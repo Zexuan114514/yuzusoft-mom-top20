@@ -1,0 +1,45 @@
+﻿candidate_id,game_order,game_zh,zh_name,ja_name,route_tier,vndb_character_url,official_character_url,official_game_url,vndb_vn_url
+01,1,DRACU-RIOT!,矢来美羽,矢来 美羽,base,https://vndb.org/c5025,https://www.yuzu-soft.com/ja/dracuriot.html,https://www.yuzu-soft.com/ja/dracuriot.html,https://vndb.org/v8213
+02,1,DRACU-RIOT!,布良梓,布良 梓,base,https://vndb.org/c5026,https://www.yuzu-soft.com/ja/dracuriot.html,https://www.yuzu-soft.com/ja/dracuriot.html,https://vndb.org/v8213
+03,1,DRACU-RIOT!,稻丛莉音,稲叢 莉音,base,https://vndb.org/c5027,https://www.yuzu-soft.com/ja/dracuriot.html,https://www.yuzu-soft.com/ja/dracuriot.html,https://vndb.org/v8213
+04,1,DRACU-RIOT!,艾莉娜·欧莱乌娜·艾文,エリナ・オレゴヴナ・アヴェーン,base,https://vndb.org/c5028,https://www.yuzu-soft.com/ja/dracuriot.html,https://www.yuzu-soft.com/ja/dracuriot.html,https://vndb.org/v8213
+05,1,DRACU-RIOT!,尼古拉·凯菲尤斯,ニコラ・ケフェウス,extra,https://vndb.org/c13821,https://www.yuzu-soft.com/ja/dracuriot.html,https://www.yuzu-soft.com/ja/dracuriot.html,https://vndb.org/v8213
+06,2,天色幻想岛,夏莉·沃里克,シャーリィ・ウォリック,base,https://vndb.org/c12410,https://www.yuzu-soft.com/ja/amairo.html,https://www.yuzu-soft.com/ja/amairo.html,https://vndb.org/v12167
+07,2,天色幻想岛,天雾夕音,天霧 夕音,base,https://vndb.org/c12411,https://www.yuzu-soft.com/ja/amairo.html,https://www.yuzu-soft.com/ja/amairo.html,https://vndb.org/v12167
+08,2,天色幻想岛,白鹿爱莉,白鹿 愛莉,base,https://vndb.org/c12412,https://www.yuzu-soft.com/ja/amairo.html,https://www.yuzu-soft.com/ja/amairo.html,https://vndb.org/v12167
+09,2,天色幻想岛,真咲·盖亚尔,真咲・ガイヤール,base,https://vndb.org/c12413,https://www.yuzu-soft.com/ja/amairo.html,https://www.yuzu-soft.com/ja/amairo.html,https://vndb.org/v12167
+10,2,天色幻想岛,火宫木乃香,火宮 木乃香,extra,https://vndb.org/c12416,https://www.yuzu-soft.com/ja/amairo.html,https://www.yuzu-soft.com/ja/amairo.html,https://vndb.org/v12167
+11,2,天色幻想岛,缇娅·霍亨维尔芬,ティア・ホーエンヴェルフェン,extra,https://vndb.org/c12415,https://www.yuzu-soft.com/ja/amairo.html,https://www.yuzu-soft.com/ja/amairo.html,https://vndb.org/v12167
+12,3,魔女的夜宴,绫地宁宁,綾地 寧々,base,https://vndb.org/c26597,https://www.yuzu-soft.com/products/sothewitch/character.html,https://www.yuzu-soft.com/products/sothewitch/index.html,https://vndb.org/v16044
+13,3,魔女的夜宴,因幡巡,因幡 めぐる,base,https://vndb.org/c26598,https://www.yuzu-soft.com/products/sothewitch/character.html,https://www.yuzu-soft.com/products/sothewitch/index.html,https://vndb.org/v16044
+14,3,魔女的夜宴,椎叶䌷,椎葉 紬,base,https://vndb.org/c26599,https://www.yuzu-soft.com/products/sothewitch/character.html,https://www.yuzu-soft.com/products/sothewitch/index.html,https://vndb.org/v16044
+15,3,魔女的夜宴,户隐憧子,戸隠 憧子,base,https://vndb.org/c26600,https://www.yuzu-soft.com/products/sothewitch/character.html,https://www.yuzu-soft.com/products/sothewitch/index.html,https://vndb.org/v16044
+16,3,魔女的夜宴,假屋和奏,仮屋 和奏,extra,https://vndb.org/c26601,https://www.yuzu-soft.com/products/sothewitch/character.html,https://www.yuzu-soft.com/products/sothewitch/index.html,https://vndb.org/v16044
+17,4,千恋＊万花,朝武芳乃,朝武 芳乃,base,https://vndb.org/c44768,https://www.yuzu-soft.com/products/senren/chara.html,https://www.yuzu-soft.com/products/senren/index.html,https://vndb.org/v19073
+18,4,千恋＊万花,常陆茉子,常陸 茉子,base,https://vndb.org/c44769,https://www.yuzu-soft.com/products/senren/chara.html,https://www.yuzu-soft.com/products/senren/index.html,https://vndb.org/v19073
+19,4,千恋＊万花,丛雨,ムラサメ,base,https://vndb.org/c44770,https://www.yuzu-soft.com/products/senren/chara.html,https://www.yuzu-soft.com/products/senren/index.html,https://vndb.org/v19073
+20,4,千恋＊万花,蕾娜·列支敦瑙尔,レナ・リヒテナウアー,base,https://vndb.org/c44771,https://www.yuzu-soft.com/products/senren/chara.html,https://www.yuzu-soft.com/products/senren/index.html,https://vndb.org/v19073
+21,4,千恋＊万花,鞍马小春,鞍馬 小春,extra,https://vndb.org/c44772,https://www.yuzu-soft.com/products/senren/chara.html,https://www.yuzu-soft.com/products/senren/index.html,https://vndb.org/v19073
+22,4,千恋＊万花,马庭芦花,馬庭 芦花,extra,https://vndb.org/c44773,https://www.yuzu-soft.com/products/senren/chara.html,https://www.yuzu-soft.com/products/senren/index.html,https://vndb.org/v19073
+23,5,RIDDLE JOKER,三司绫濑,三司 あやせ,base,https://vndb.org/c66155,https://hikarifield.co.jp/riddle/character.html,https://www.yuzu-soft.com/products/riddle/index.html,https://vndb.org/v22230
+24,5,RIDDLE JOKER,在原七海,在原 七海,base,https://vndb.org/c66156,https://hikarifield.co.jp/riddle/character.html,https://www.yuzu-soft.com/products/riddle/index.html,https://vndb.org/v22230
+25,5,RIDDLE JOKER,式部茉优,式部 茉優,base,https://vndb.org/c66157,https://hikarifield.co.jp/riddle/character.html,https://www.yuzu-soft.com/products/riddle/index.html,https://vndb.org/v22230
+26,5,RIDDLE JOKER,二条院羽月,二条院 羽月,base,https://vndb.org/c66158,https://hikarifield.co.jp/riddle/character.html,https://www.yuzu-soft.com/products/riddle/index.html,https://vndb.org/v22230
+27,5,RIDDLE JOKER,壬生千咲,壬生 千咲,extra,https://vndb.org/c66159,https://hikarifield.co.jp/riddle/character.html,https://www.yuzu-soft.com/products/riddle/index.html,https://vndb.org/v22230
+28,6,星光咖啡馆与死神之蝶,明月栞那,明月 栞那,base,https://vndb.org/c85052,https://hikarifield.co.jp/stella/character.html,https://www.yuzu-soft.com/products/stella/index.html,https://vndb.org/v26414
+29,6,星光咖啡馆与死神之蝶,四季夏目,四季 ナツメ,base,https://vndb.org/c85053,https://hikarifield.co.jp/stella/character.html,https://www.yuzu-soft.com/products/stella/index.html,https://vndb.org/v26414
+30,6,星光咖啡馆与死神之蝶,墨染希,墨染 希,base,https://vndb.org/c85054,https://hikarifield.co.jp/stella/character.html,https://www.yuzu-soft.com/products/stella/index.html,https://vndb.org/v26414
+31,6,星光咖啡馆与死神之蝶,火打谷爱衣,火打谷 愛衣,base,https://vndb.org/c85055,https://hikarifield.co.jp/stella/character.html,https://www.yuzu-soft.com/products/stella/index.html,https://vndb.org/v26414
+32,6,星光咖啡馆与死神之蝶,汐山凉音,汐山 涼音,extra,https://vndb.org/c85056,https://hikarifield.co.jp/stella/character.html,https://www.yuzu-soft.com/products/stella/index.html,https://vndb.org/v26414
+33,7,天使☆嚣嚣 RE-BOOT!,白雪乃爱,白雪 乃愛,base,https://vndb.org/c120148,https://hikarifield.co.jp/tenshisouzou/,https://www.yuzu-soft.com/products/ten_sz/index.html,https://vndb.org/v40520
+34,7,天使☆嚣嚣 RE-BOOT!,谷风天音,谷風 天音,base,https://vndb.org/c120149,https://hikarifield.co.jp/tenshisouzou/,https://www.yuzu-soft.com/products/ten_sz/index.html,https://vndb.org/v40520
+35,7,天使☆嚣嚣 RE-BOOT!,小云雀来海,小雲雀 来海,base,https://vndb.org/c120152,https://hikarifield.co.jp/tenshisouzou/,https://www.yuzu-soft.com/products/ten_sz/index.html,https://vndb.org/v40520
+36,7,天使☆嚣嚣 RE-BOOT!,星河辉耶,星河 かぐ耶 / カクア・シュトリア,base,https://vndb.org/c120153,https://hikarifield.co.jp/tenshisouzou/,https://www.yuzu-soft.com/products/ten_sz/index.html,https://vndb.org/v40520
+37,7,天使☆嚣嚣 RE-BOOT!,高楯欧丽叶,高楯 オリエ / オリエ・ルヴァク,extra,https://vndb.org/c120154,https://hikarifield.co.jp/tenshisouzou/,https://www.yuzu-soft.com/products/ten_sz/index.html,https://vndb.org/v40520
+38,7,天使☆嚣嚣 RE-BOOT!,百里风实花,百里 風実花,extra,https://vndb.org/c120155,https://hikarifield.co.jp/tenshisouzou/,https://www.yuzu-soft.com/products/ten_sz/index.html,https://vndb.org/v40520
+39,8,LimeLight Lemonade Jam,阳见惠凪,陽見 恵凪,base,https://vndb.org/c153623,https://www.yuzu-soft.com/products/lllj/index.html#mainchara,https://www.yuzu-soft.com/products/lllj/index.html,https://vndb.org/v56650
+40,8,LimeLight Lemonade Jam,隐杏珠,隠 杏珠,base,https://vndb.org/c153624,https://www.yuzu-soft.com/products/lllj/index.html#mainchara,https://www.yuzu-soft.com/products/lllj/index.html,https://vndb.org/v56650
+41,8,LimeLight Lemonade Jam,嶌越月望,嶌越 月望,base,https://vndb.org/c153625,https://www.yuzu-soft.com/products/lllj/index.html#mainchara,https://www.yuzu-soft.com/products/lllj/index.html,https://vndb.org/v56650
+42,8,LimeLight Lemonade Jam,二见原莉莉子,二見原 莉々子,base,https://vndb.org/c153626,https://www.yuzu-soft.com/products/lllj/index.html#mainchara,https://www.yuzu-soft.com/products/lllj/index.html,https://vndb.org/v56650
+43,8,LimeLight Lemonade Jam,砾川美玖,礫川 美玖,extra,https://vndb.org/c153627,https://www.yuzu-soft.com/products/lllj/index.html#mainchara,https://www.yuzu-soft.com/products/lllj/index.html,https://vndb.org/v56650
+44,8,LimeLight Lemonade Jam,茶园那优花,茶園 那優花,extra,https://vndb.org/c153628,https://www.yuzu-soft.com/products/lllj/index.html#mainchara,https://www.yuzu-soft.com/products/lllj/index.html,https://vndb.org/v56650
